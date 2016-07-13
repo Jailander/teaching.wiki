@@ -37,6 +37,9 @@ Habilitar el repositorio de LCAS:
 1. Mover el robot con teclado:
 `roslaunch kobuki_keyop keyop.launch`
 
+
+## Código ejemplo clase
+
 ```python
 #!/usr/bin/env python
 
