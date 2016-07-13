@@ -5,15 +5,19 @@
 Habilitar el repositorio de LCAS:
 
 1. Añadir llave publica de LCAS:
+
 `curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -`
 
 1. Añadir el repositorio de LCAS:
+
 `sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/release`
 
 1. Actualizar la instalación:
+
 `sudo apt-get update`
 
 1. Instalar el paquete "uol_cmp3641m" que va a servir de base para nuestras tareas:
+
 `sudo apt-get install ros-indigo-uol-cmp3641m`
 
 ## 2. Ejecutar simulación
