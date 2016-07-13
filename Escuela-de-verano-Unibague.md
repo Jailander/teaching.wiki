@@ -37,6 +37,66 @@ Habilitar el repositorio de LCAS:
 1. Mover el robot con teclado:
 `roslaunch kobuki_keyop keyop.launch`
 
+```python
+#!/usr/bin/env python
+
+import rospy
+#from std_msgs.msg import String
+from sensor_msgs.msg import LaserScan
+
+def callback(data):
+    print "-----------"
+    angle_min=(data.angle_min*180)/3.141592
+    angle_max=(data.angle_max*180)/3.141592
+    minval = min(data.ranges)
+    maxval = max(data.ranges)
+    minind = data.ranges.index(min(data.ranges))
+    maxind = data.ranges.index(max(data.ranges))
+    ang_inc = (((data.angle_max*180)/3.141592) - ((data.angle_min*180)/3.141592))/len(data.ranges)
+    print minval, minind
+    print maxval, maxind
+    print (data.angle_min*180)/3.141592, (data.angle_max*180)/3.141592, ang_inc
+    print (minind*ang_inc)-angle_min, (maxind*ang_inc)-angle_min    
+    print "++++++++"
+    listind=[]
+    listind.append(0)
+    listind.append(int(len(data.ranges)/3))
+    listind.append(int((len(data.ranges)/3)*2))
+    listind.append(-1)
+    print listind
+    for i in range(1, len(data.ranges)):
+        print ".................."
+        minval = min(data.ranges[(listind[i-1]):(listind[i])])
+        maxval = max(data.ranges[listind[i-1]:listind[i]])
+        print minval, maxval
+#    minval=1000.0
+#    maxval=0.0
+#    for i in data.ranges:
+#        if i < minval:
+#            minval=i
+#        if i > maxval:
+#            maxval=i
+#    print minval, maxval
+
+
+def listener():
+
+    # In ROS, nodes are uniquely named. If two nodes with the same
+    # name are launched, the previous one is kicked off. The
+    # anonymous=True flag means that rospy will choose a unique
+    # name for our 'listener' node so that multiple listeners can
+    # run simultaneously.
+    rospy.init_node('listener', anonymous=True)
+
+    rospy.Subscriber('/scan', LaserScan, callback)
+
+    # spin() simply keeps python from exiting until this node is stopped
+    rospy.spin()
+
+if __name__ == '__main__':
+    listener()
+```
+
 
 ## 3. Crear simulación personalizada 
 
