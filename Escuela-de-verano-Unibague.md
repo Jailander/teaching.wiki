@@ -109,15 +109,14 @@ if __name__ == '__main__':
 
 ### desde el terminal
 ```
-rostopic pub /cmd_vel geometry_msgs/Twist "
-linear:
+rostopic pub /cmd_vel_mux/input/teleop geometry_msgs/Twist "linear:
   x: 0.0
   y: 0.0
   z: 0.0
 angular:
   x: 0.0
   y: 0.0
-  z: 0.2" -r 1 
+  z: 0.2" -r1 
 ```
 
 ### Desde python
