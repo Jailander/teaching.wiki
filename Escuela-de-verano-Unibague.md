@@ -105,6 +105,27 @@ if __name__ == '__main__':
 
 `wget https://gist.githubusercontent.com/Jailander/b23fc3c21a85bc35ad48bfdd21234f60/raw/b991faa3210154136377ae74524e54500b7b7868/sensor_laser.py`
 
+## Enviar Comandos al robot
+
+### desde el terminal
+rostopic pub /cmd_vel geometry_msgs/Twist "
+linear:
+  x: 0.0
+  y: 0.0
+  z: 0.0
+angular:
+  x: 0.0
+  y: 0.0
+  z: 0.2" -r 1 
+
+
+### Desde python
+
+`wget https://gist.githubusercontent.com/Jailander/74c09158f8ca35a2171f1eb7b2b87299/raw/9e469d7953fb7b5df4fd24e6a465c3351604abeb/send_velocities.py`
+
+`chmod +x send_velocities.py`
+
+
 ## 3. Crear simulación personalizada 
 
 1. Añadir objetos
