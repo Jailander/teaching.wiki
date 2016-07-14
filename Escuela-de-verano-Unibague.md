@@ -103,7 +103,7 @@ if __name__ == '__main__':
 
 ## Respuesta tarea
 
-`https://gist.githubusercontent.com/Jailander/b23fc3c21a85bc35ad48bfdd21234f60/raw/b991faa3210154136377ae74524e54500b7b7868/sensor_laser.py`
+`wget https://gist.githubusercontent.com/Jailander/b23fc3c21a85bc35ad48bfdd21234f60/raw/b991faa3210154136377ae74524e54500b7b7868/sensor_laser.py`
 
 ## 3. Crear simulación personalizada 
 
