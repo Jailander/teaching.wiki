@@ -101,6 +101,10 @@ if __name__ == '__main__':
 ```
 
 
+## Respuesta tarea
+
+`wget https://gist.githubusercontent.com/Jailander/b23fc3c21a85bc35ad48bfdd21234f60/raw/dac6ac2e18244531ef48d9b1a54330c1cf07bfaf/sensor_laser.py`
+
 ## 3. Crear simulación personalizada 
 
 1. Añadir objetos
