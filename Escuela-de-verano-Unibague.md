@@ -127,6 +127,9 @@ angular:
 
 `chmod +x send_velocities.py`
 
+## Segmentación de color
+
+[Ir a este link](https://github.com/Jailander/teaching/wiki/CMP3103M#week-3-computer-vision-with-ros-and-opencv)
 
 ## 3. Crear simulación personalizada 
 
