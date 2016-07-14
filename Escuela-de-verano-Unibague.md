@@ -121,7 +121,9 @@ angular:
 
 ### Desde python
 
-`wget https://gist.githubusercontent.com/Jailander/74c09158f8ca35a2171f1eb7b2b87299/raw/9e469d7953fb7b5df4fd24e6a465c3351604abeb/send_velocities.py`
+**Codigo final de la clase**
+
+`https://gist.githubusercontent.com/Jailander/74c09158f8ca35a2171f1eb7b2b87299/raw/b14ae26a8b8743230ab8f3d31d6d53ddfe4b2db5/send_velocities.py`
 
 `chmod +x send_velocities.py`
 
