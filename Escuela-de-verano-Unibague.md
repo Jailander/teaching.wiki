@@ -108,6 +108,7 @@ if __name__ == '__main__':
 ## Enviar Comandos al robot
 
 ### desde el terminal
+```
 rostopic pub /cmd_vel geometry_msgs/Twist "
 linear:
   x: 0.0
@@ -117,7 +118,7 @@ angular:
   x: 0.0
   y: 0.0
   z: 0.2" -r 1 
-
+```
 
 ### Desde python
 
