@@ -151,3 +151,20 @@ angular:
 ## 4. Crear Mapa
 
 1. `rosrun gmapping slam_gmapping`
+
+## 5. Ultima clase
+
+Ejemplo ultima clase:
+
+`wget https://gist.githubusercontent.com/Jailander/b23fc3c21a85bc35ad48bfdd21234f60/raw/3d8755846ed24133d0b2c64672da88db7075cacc/sensor_laser.py`
+
+```PYTHON
+a='Izquierda, 19; Derecha, 23; centro,30'
+b= a.split(;)
+c=[]
+d=[]
+for i in b:
+   temp=i.split(',')
+   c.append(temp[0])
+   d.append(int(temp[1]))
+```
