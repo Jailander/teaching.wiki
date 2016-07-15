@@ -131,6 +131,15 @@ angular:
 
 [Ir a este link](https://github.com/Jailander/teaching/wiki/CMP3103M#week-3-computer-vision-with-ros-and-opencv)
 
+* Cargar Imagen:
+`wget https://raw.githubusercontent.com/LCAS/teaching/indigo-devel/cmp3641m-code-fragments/scripts/opencv_intro.py`
+
+* Recibir Imagen en ROS:
+`wget https://raw.githubusercontent.com/LCAS/teaching/indigo-devel/cmp3641m-code-fragments/scripts/opencv_bridge.py`
+
+* Jugar con colores:
+`wget https://raw.githubusercontent.com/LCAS/teaching/indigo-devel/cmp3641m-code-fragments/scripts/color_contours.py`
+
 ## 3. Crear simulación personalizada 
 
 1. Añadir objetos
