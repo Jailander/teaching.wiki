@@ -1,5 +1,9 @@
 #Escuela de verano Unibague
 
+## Presentacion en PDF
+
+Descargar de este link: [https://drive.google.com/open?id=0B2bBn3sIAgYRMFQ2akQxaVRSd2c](https://drive.google.com/open?id=0B2bBn3sIAgYRMFQ2akQxaVRSd2c)
+
 ## 1. Algunos pasos previos
 
 Habilitar el repositorio de LCAS:
